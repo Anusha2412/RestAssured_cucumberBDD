@@ -1,0 +1,92 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="Cucumber" time="4.202" tests="11" skipped="0" failures="0" errors="0">
+<testcase classname="OS Net Stations - Single Station Endpoint" name="GET /stations/{stationId} returns HTTP 200 for a known station" time="0.851">
+<system-out><![CDATA[
+Given the OS Net API is available...........................................passed
+Given a known station ID "ABEP".............................................passed
+When I request details for that station.....................................passed
+Then the response status code should be 200.................................passed
+]]></system-out>
+</testcase>
+<testcase classname="OS Net Stations - Single Station Endpoint" name="GET /stations/{stationId} returns HTTP 404 for an unknown station" time="0.261">
+<system-out><![CDATA[
+Given the OS Net API is available...........................................passed
+Given an unknown station ID "ZZZZ"..........................................passed
+When I request details for that station.....................................passed
+Then the response status code should be 404.................................passed
+]]></system-out>
+</testcase>
+<testcase classname="OS Net Stations - Single Station Endpoint" name="The returned station ID matches the requested ID" time="0.447">
+<system-out><![CDATA[
+Given the OS Net API is available...........................................passed
+Given a known station ID "ABEP".............................................passed
+When I request details for that station.....................................passed
+Then the response stationId should equal "ABEP".............................passed
+]]></system-out>
+</testcase>
+<testcase classname="OS Net Stations - Single Station Endpoint" name="The returned station has a non-blank stationName" time="0.239">
+<system-out><![CDATA[
+Given the OS Net API is available...........................................passed
+Given a known station ID "ABEP".............................................passed
+When I request details for that station.....................................passed
+Then the response should contain a non-blank "stationName"..................passed
+]]></system-out>
+</testcase>
+<testcase classname="OS Net Stations - Single Station Endpoint" name="Single station response contains all required coordinate fields" time="0.243">
+<system-out><![CDATA[
+Given the OS Net API is available...........................................passed
+Given a known station ID "ABEP".............................................passed
+When I request details for that station.....................................passed
+Then the station response should contain the coordinate fields:.............passed
+]]></system-out>
+</testcase>
+<testcase classname="OS Net Stations - Station Log Endpoint" name="GET /stations/{stationId}/log returns HTTP 200 for a known station" time="0.355">
+<system-out><![CDATA[
+Given the OS Net API is available...........................................passed
+Given a known station ID "ABEP".............................................passed
+When I request the log for that station.....................................passed
+Then the response status code should be 200.................................passed
+]]></system-out>
+</testcase>
+<testcase classname="OS Net Stations - Station Log Endpoint" name="GET /stations/{stationId}/log returns HTTP 404 for an unknown station" time="0.225">
+<system-out><![CDATA[
+Given the OS Net API is available...........................................passed
+Given an unknown station ID "ZZZZ"..........................................passed
+When I request the log for that station.....................................passed
+Then the response status code should be 404.................................passed
+]]></system-out>
+</testcase>
+<testcase classname="OS Net Stations - Station Log Endpoint" name="The log response body is not empty" time="0.268">
+<system-out><![CDATA[
+Given the OS Net API is available...........................................passed
+Given a known station ID "ABEP".............................................passed
+When I request the log for that station.....................................passed
+Then the response body should not be empty..................................passed
+]]></system-out>
+</testcase>
+<testcase classname="OS Net Stations - Station Log Endpoint" name="The log response Content-Type is text/plain or application/xml" time="0.205">
+<system-out><![CDATA[
+Given the OS Net API is available...........................................passed
+Given a known station ID "ABEP".............................................passed
+When I request the log for that station.....................................passed
+Then the Content-Type header should be one of "text/plain", "application/xml", "application/problem+json".passed
+Then the response status code should be 200 or 404..........................passed
+]]></system-out>
+</testcase>
+<testcase classname="OS Net Stations - List Endpoint" name="GET /stations returns HTTP 200" time="0.607">
+<system-out><![CDATA[
+Given the OS Net API is available...........................................passed
+When I request the list of all stations.....................................passed
+Then the response status code should be 200.................................passed
+Then the response body should be a non-empty JSON array.....................passed
+Then every station in the list should have a non-blank "stationId"..........passed
+]]></system-out>
+</testcase>
+<testcase classname="OS Net Stations - List Endpoint" name="Each station contains required coordinate fields" time="0.401">
+<system-out><![CDATA[
+Given the OS Net API is available...........................................passed
+When I request the list of all stations.....................................passed
+Then every station should contain the mandatory coordinate fields:..........passed
+]]></system-out>
+</testcase>
+</testsuite>

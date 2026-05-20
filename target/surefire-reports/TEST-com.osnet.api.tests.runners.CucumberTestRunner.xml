@@ -1,0 +1,249 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="https://maven.apache.org/surefire/maven-surefire-plugin/xsd/surefire-test-report-3.0.xsd" version="3.0" name="com.osnet.api.tests.runners.CucumberTestRunner" time="4.352" tests="11" errors="0" skipped="0" failures="0">
+  <properties>
+    <property name="java.specification.version" value="21"/>
+    <property name="sun.jnu.encoding" value="UTF-8"/>
+    <property name="java.class.path" value="/Users/anushaasuri/Downloads/osnet-api-tests/target/test-classes:/Users/anushaasuri/Downloads/osnet-api-tests/target/classes:/Users/anushaasuri/.m2/repository/io/rest-assured/rest-assured/5.4.0/rest-assured-5.4.0.jar:/Users/anushaasuri/.m2/repository/org/apache/groovy/groovy/4.0.16/groovy-4.0.16.jar:/Users/anushaasuri/.m2/repository/org/apache/groovy/groovy-xml/4.0.16/groovy-xml-4.0.16.jar:/Users/anushaasuri/.m2/repository/org/apache/httpcomponents/httpclient/4.5.13/httpclient-4.5.13.jar:/Users/anushaasuri/.m2/repository/org/apache/httpcomponents/httpcore/4.4.13/httpcore-4.4.13.jar:/Users/anushaasuri/.m2/repository/commons-logging/commons-logging/1.2/commons-logging-1.2.jar:/Users/anushaasuri/.m2/repository/commons-codec/commons-codec/1.11/commons-codec-1.11.jar:/Users/anushaasuri/.m2/repository/org/apache/httpcomponents/httpmime/4.5.13/httpmime-4.5.13.jar:/Users/anushaasuri/.m2/repository/org/hamcrest/hamcrest/2.2/hamcrest-2.2.jar:/Users/anushaasuri/.m2/repository/org/ccil/cowan/tagsoup/tagsoup/1.2.1/tagsoup-1.2.1.jar:/Users/anushaasuri/.m2/repository/io/rest-assured/json-path/5.4.0/json-path-5.4.0.jar:/Users/anushaasuri/.m2/repository/org/apache/groovy/groovy-json/4.0.16/groovy-json-4.0.16.jar:/Users/anushaasuri/.m2/repository/io/rest-assured/rest-assured-common/5.4.0/rest-assured-common-5.4.0.jar:/Users/anushaasuri/.m2/repository/io/rest-assured/xml-path/5.4.0/xml-path-5.4.0.jar:/Users/anushaasuri/.m2/repository/io/cucumber/cucumber-picocontainer/7.15.0/cucumber-picocontainer-7.15.0.jar:/Users/anushaasuri/.m2/repository/io/cucumber/cucumber-core/7.15.0/cucumber-core-7.15.0.jar:/Users/anushaasuri/.m2/repository/io/cucumber/cucumber-gherkin/7.15.0/cucumber-gherkin-7.15.0.jar:/Users/anushaasuri/.m2/repository/io/cucumber/cucumber-gherkin-messages/7.15.0/cucumber-gherkin-messages-7.15.0.jar:/Users/anushaasuri/.m2/repository/io/cucumber/gherkin/26.2.0/gherkin-26.2.0.jar:/Users/anushaasuri/.m2/repository/io/cucumber/messages/22.0.0/messages-22.0.0.jar:/Users/anushaasuri/.m2/repository/io/cucumber/tag-expressions/6.0.0/tag-expressions-6.0.0.jar:/Users/anushaasuri/.m2/repository/io/cucumber/cucumber-expressions/17.0.1/cucumber-expressions-17.0.1.jar:/Users/anushaasuri/.m2/repository/io/cucumber/datatable/7.15.0/datatable-7.15.0.jar:/Users/anushaasuri/.m2/repository/io/cucumber/cucumber-plugin/7.15.0/cucumber-plugin-7.15.0.jar:/Users/anushaasuri/.m2/repository/io/cucumber/docstring/7.15.0/docstring-7.15.0.jar:/Users/anushaasuri/.m2/repository/io/cucumber/html-formatter/20.4.0/html-formatter-20.4.0.jar:/Users/anushaasuri/.m2/repository/io/cucumber/junit-xml-formatter/0.2.0/junit-xml-formatter-0.2.0.jar:/Users/anushaasuri/.m2/repository/io/cucumber/ci-environment/10.0.0/ci-environment-10.0.0.jar:/Users/anushaasuri/.m2/repository/org/apiguardian/apiguardian-api/1.1.2/apiguardian-api-1.1.2.jar:/Users/anushaasuri/.m2/repository/org/picocontainer/picocontainer/2.15/picocontainer-2.15.jar:/Users/anushaasuri/.m2/repository/io/cucumber/cucumber-java/7.15.0/cucumber-java-7.15.0.jar:/Users/anushaasuri/.m2/repository/io/cucumber/cucumber-junit-platform-engine/7.15.0/cucumber-junit-platform-engine-7.15.0.jar:/Users/anushaasuri/.m2/repository/org/junit/platform/junit-platform-engine/1.10.1/junit-platform-engine-1.10.1.jar:/Users/anushaasuri/.m2/repository/org/junit/jupiter/junit-jupiter-api/5.10.1/junit-jupiter-api-5.10.1.jar:/Users/anushaasuri/.m2/repository/org/opentest4j/opentest4j/1.3.0/opentest4j-1.3.0.jar:/Users/anushaasuri/.m2/repository/org/junit/platform/junit-platform-commons/1.10.1/junit-platform-commons-1.10.1.jar:/Users/anushaasuri/.m2/repository/org/junit/jupiter/junit-jupiter-engine/5.10.1/junit-jupiter-engine-5.10.1.jar:/Users/anushaasuri/.m2/repository/org/junit/platform/junit-platform-suite/1.10.1/junit-platform-suite-1.10.1.jar:/Users/anushaasuri/.m2/repository/org/junit/platform/junit-platform-suite-api/1.10.1/junit-platform-suite-api-1.10.1.jar:/Users/anushaasuri/.m2/repository/org/junit/platform/junit-platform-suite-engine/1.10.1/junit-platform-suite-engine-1.10.1.jar:/Users/anushaasuri/.m2/repository/org/junit/platform/junit-platform-suite-commons/1.10.1/junit-platform-suite-commons-1.10.1.jar:/Users/anushaasuri/.m2/repository/org/junit/platform/junit-platform-launcher/1.10.1/junit-platform-launcher-1.10.1.jar:/Users/anushaasuri/.m2/repository/com/fasterxml/jackson/core/jackson-databind/2.16.1/jackson-databind-2.16.1.jar:/Users/anushaasuri/.m2/repository/com/fasterxml/jackson/core/jackson-annotations/2.16.1/jackson-annotations-2.16.1.jar:/Users/anushaasuri/.m2/repository/com/fasterxml/jackson/core/jackson-core/2.16.1/jackson-core-2.16.1.jar:/Users/anushaasuri/.m2/repository/org/assertj/assertj-core/3.25.1/assertj-core-3.25.1.jar:/Users/anushaasuri/.m2/repository/net/bytebuddy/byte-buddy/1.14.11/byte-buddy-1.14.11.jar:/Users/anushaasuri/.m2/repository/net/masterthought/cucumber-reporting/5.7.7/cucumber-reporting-5.7.7.jar:/Users/anushaasuri/.m2/repository/com/fasterxml/jackson/datatype/jackson-datatype-jsr310/2.15.2/jackson-datatype-jsr310-2.15.2.jar:/Users/anushaasuri/.m2/repository/org/apache/velocity/velocity-engine-core/2.3/velocity-engine-core-2.3.jar:/Users/anushaasuri/.m2/repository/org/slf4j/slf4j-api/1.7.30/slf4j-api-1.7.30.jar:/Users/anushaasuri/.m2/repository/joda-time/joda-time/2.12.5/joda-time-2.12.5.jar:/Users/anushaasuri/.m2/repository/org/apache/commons/commons-lang3/3.13.0/commons-lang3-3.13.0.jar:/Users/anushaasuri/.m2/repository/commons-io/commons-io/2.7/commons-io-2.7.jar:/Users/anushaasuri/.m2/repository/org/codehaus/plexus/plexus-utils/3.5.1/plexus-utils-3.5.1.jar:/Users/anushaasuri/.m2/repository/org/jsoup/jsoup/1.16.1/jsoup-1.16.1.jar:/Users/anushaasuri/.m2/repository/com/googlecode/owasp-java-html-sanitizer/owasp-java-html-sanitizer/20220608.1/owasp-java-html-sanitizer-20220608.1.jar:/Users/anushaasuri/.m2/repository/com/google/guava/guava/30.1-jre/guava-30.1-jre.jar:/Users/anushaasuri/.m2/repository/com/google/guava/failureaccess/1.0.1/failureaccess-1.0.1.jar:/Users/anushaasuri/.m2/repository/com/google/guava/listenablefuture/9999.0-empty-to-avoid-conflict-with-guava/listenablefuture-9999.0-empty-to-avoid-conflict-with-guava.jar:/Users/anushaasuri/.m2/repository/com/google/code/findbugs/jsr305/3.0.2/jsr305-3.0.2.jar:/Users/anushaasuri/.m2/repository/org/checkerframework/checker-qual/3.5.0/checker-qual-3.5.0.jar:/Users/anushaasuri/.m2/repository/com/google/errorprone/error_prone_annotations/2.3.4/error_prone_annotations-2.3.4.jar:/Users/anushaasuri/.m2/repository/com/google/j2objc/j2objc-annotations/1.3/j2objc-annotations-1.3.jar:/Users/anushaasuri/.m2/repository/commons-configuration/commons-configuration/1.10/commons-configuration-1.10.jar:/Users/anushaasuri/.m2/repository/commons-lang/commons-lang/2.6/commons-lang-2.6.jar:"/>
+    <property name="java.vm.vendor" value="Oracle Corporation"/>
+    <property name="cucumber.junit-platform.naming-strategy" value="long"/>
+    <property name="sun.arch.data.model" value="64"/>
+    <property name="java.vendor.url" value="https://java.oracle.com/"/>
+    <property name="user.timezone" value="Europe/London"/>
+    <property name="os.name" value="Mac OS X"/>
+    <property name="java.vm.specification.version" value="21"/>
+    <property name="sun.java.launcher" value="SUN_STANDARD"/>
+    <property name="user.country" value="GB"/>
+    <property name="sun.boot.library.path" value="/Library/Java/JavaVirtualMachines/jdk-21.jdk/Contents/Home/lib"/>
+    <property name="sun.java.command" value="/Users/anushaasuri/Downloads/osnet-api-tests/target/surefire/surefirebooter-20260520131326363_3.jar /Users/anushaasuri/Downloads/osnet-api-tests/target/surefire 2026-05-20T13-13-26_323-jvmRun1 surefire-20260520131326363_1tmp surefire_0-20260520131326363_2tmp"/>
+    <property name="http.nonProxyHosts" value="local|*.local|169.254/16|*.169.254/16"/>
+    <property name="jdk.debug" value="release"/>
+    <property name="surefire.test.class.path" value="/Users/anushaasuri/Downloads/osnet-api-tests/target/test-classes:/Users/anushaasuri/Downloads/osnet-api-tests/target/classes:/Users/anushaasuri/.m2/repository/io/rest-assured/rest-assured/5.4.0/rest-assured-5.4.0.jar:/Users/anushaasuri/.m2/repository/org/apache/groovy/groovy/4.0.16/groovy-4.0.16.jar:/Users/anushaasuri/.m2/repository/org/apache/groovy/groovy-xml/4.0.16/groovy-xml-4.0.16.jar:/Users/anushaasuri/.m2/repository/org/apache/httpcomponents/httpclient/4.5.13/httpclient-4.5.13.jar:/Users/anushaasuri/.m2/repository/org/apache/httpcomponents/httpcore/4.4.13/httpcore-4.4.13.jar:/Users/anushaasuri/.m2/repository/commons-logging/commons-logging/1.2/commons-logging-1.2.jar:/Users/anushaasuri/.m2/repository/commons-codec/commons-codec/1.11/commons-codec-1.11.jar:/Users/anushaasuri/.m2/repository/org/apache/httpcomponents/httpmime/4.5.13/httpmime-4.5.13.jar:/Users/anushaasuri/.m2/repository/org/hamcrest/hamcrest/2.2/hamcrest-2.2.jar:/Users/anushaasuri/.m2/repository/org/ccil/cowan/tagsoup/tagsoup/1.2.1/tagsoup-1.2.1.jar:/Users/anushaasuri/.m2/repository/io/rest-assured/json-path/5.4.0/json-path-5.4.0.jar:/Users/anushaasuri/.m2/repository/org/apache/groovy/groovy-json/4.0.16/groovy-json-4.0.16.jar:/Users/anushaasuri/.m2/repository/io/rest-assured/rest-assured-common/5.4.0/rest-assured-common-5.4.0.jar:/Users/anushaasuri/.m2/repository/io/rest-assured/xml-path/5.4.0/xml-path-5.4.0.jar:/Users/anushaasuri/.m2/repository/io/cucumber/cucumber-picocontainer/7.15.0/cucumber-picocontainer-7.15.0.jar:/Users/anushaasuri/.m2/repository/io/cucumber/cucumber-core/7.15.0/cucumber-core-7.15.0.jar:/Users/anushaasuri/.m2/repository/io/cucumber/cucumber-gherkin/7.15.0/cucumber-gherkin-7.15.0.jar:/Users/anushaasuri/.m2/repository/io/cucumber/cucumber-gherkin-messages/7.15.0/cucumber-gherkin-messages-7.15.0.jar:/Users/anushaasuri/.m2/repository/io/cucumber/gherkin/26.2.0/gherkin-26.2.0.jar:/Users/anushaasuri/.m2/repository/io/cucumber/messages/22.0.0/messages-22.0.0.jar:/Users/anushaasuri/.m2/repository/io/cucumber/tag-expressions/6.0.0/tag-expressions-6.0.0.jar:/Users/anushaasuri/.m2/repository/io/cucumber/cucumber-expressions/17.0.1/cucumber-expressions-17.0.1.jar:/Users/anushaasuri/.m2/repository/io/cucumber/datatable/7.15.0/datatable-7.15.0.jar:/Users/anushaasuri/.m2/repository/io/cucumber/cucumber-plugin/7.15.0/cucumber-plugin-7.15.0.jar:/Users/anushaasuri/.m2/repository/io/cucumber/docstring/7.15.0/docstring-7.15.0.jar:/Users/anushaasuri/.m2/repository/io/cucumber/html-formatter/20.4.0/html-formatter-20.4.0.jar:/Users/anushaasuri/.m2/repository/io/cucumber/junit-xml-formatter/0.2.0/junit-xml-formatter-0.2.0.jar:/Users/anushaasuri/.m2/repository/io/cucumber/ci-environment/10.0.0/ci-environment-10.0.0.jar:/Users/anushaasuri/.m2/repository/org/apiguardian/apiguardian-api/1.1.2/apiguardian-api-1.1.2.jar:/Users/anushaasuri/.m2/repository/org/picocontainer/picocontainer/2.15/picocontainer-2.15.jar:/Users/anushaasuri/.m2/repository/io/cucumber/cucumber-java/7.15.0/cucumber-java-7.15.0.jar:/Users/anushaasuri/.m2/repository/io/cucumber/cucumber-junit-platform-engine/7.15.0/cucumber-junit-platform-engine-7.15.0.jar:/Users/anushaasuri/.m2/repository/org/junit/platform/junit-platform-engine/1.10.1/junit-platform-engine-1.10.1.jar:/Users/anushaasuri/.m2/repository/org/junit/jupiter/junit-jupiter-api/5.10.1/junit-jupiter-api-5.10.1.jar:/Users/anushaasuri/.m2/repository/org/opentest4j/opentest4j/1.3.0/opentest4j-1.3.0.jar:/Users/anushaasuri/.m2/repository/org/junit/platform/junit-platform-commons/1.10.1/junit-platform-commons-1.10.1.jar:/Users/anushaasuri/.m2/repository/org/junit/jupiter/junit-jupiter-engine/5.10.1/junit-jupiter-engine-5.10.1.jar:/Users/anushaasuri/.m2/repository/org/junit/platform/junit-platform-suite/1.10.1/junit-platform-suite-1.10.1.jar:/Users/anushaasuri/.m2/repository/org/junit/platform/junit-platform-suite-api/1.10.1/junit-platform-suite-api-1.10.1.jar:/Users/anushaasuri/.m2/repository/org/junit/platform/junit-platform-suite-engine/1.10.1/junit-platform-suite-engine-1.10.1.jar:/Users/anushaasuri/.m2/repository/org/junit/platform/junit-platform-suite-commons/1.10.1/junit-platform-suite-commons-1.10.1.jar:/Users/anushaasuri/.m2/repository/org/junit/platform/junit-platform-launcher/1.10.1/junit-platform-launcher-1.10.1.jar:/Users/anushaasuri/.m2/repository/com/fasterxml/jackson/core/jackson-databind/2.16.1/jackson-databind-2.16.1.jar:/Users/anushaasuri/.m2/repository/com/fasterxml/jackson/core/jackson-annotations/2.16.1/jackson-annotations-2.16.1.jar:/Users/anushaasuri/.m2/repository/com/fasterxml/jackson/core/jackson-core/2.16.1/jackson-core-2.16.1.jar:/Users/anushaasuri/.m2/repository/org/assertj/assertj-core/3.25.1/assertj-core-3.25.1.jar:/Users/anushaasuri/.m2/repository/net/bytebuddy/byte-buddy/1.14.11/byte-buddy-1.14.11.jar:/Users/anushaasuri/.m2/repository/net/masterthought/cucumber-reporting/5.7.7/cucumber-reporting-5.7.7.jar:/Users/anushaasuri/.m2/repository/com/fasterxml/jackson/datatype/jackson-datatype-jsr310/2.15.2/jackson-datatype-jsr310-2.15.2.jar:/Users/anushaasuri/.m2/repository/org/apache/velocity/velocity-engine-core/2.3/velocity-engine-core-2.3.jar:/Users/anushaasuri/.m2/repository/org/slf4j/slf4j-api/1.7.30/slf4j-api-1.7.30.jar:/Users/anushaasuri/.m2/repository/joda-time/joda-time/2.12.5/joda-time-2.12.5.jar:/Users/anushaasuri/.m2/repository/org/apache/commons/commons-lang3/3.13.0/commons-lang3-3.13.0.jar:/Users/anushaasuri/.m2/repository/commons-io/commons-io/2.7/commons-io-2.7.jar:/Users/anushaasuri/.m2/repository/org/codehaus/plexus/plexus-utils/3.5.1/plexus-utils-3.5.1.jar:/Users/anushaasuri/.m2/repository/org/jsoup/jsoup/1.16.1/jsoup-1.16.1.jar:/Users/anushaasuri/.m2/repository/com/googlecode/owasp-java-html-sanitizer/owasp-java-html-sanitizer/20220608.1/owasp-java-html-sanitizer-20220608.1.jar:/Users/anushaasuri/.m2/repository/com/google/guava/guava/30.1-jre/guava-30.1-jre.jar:/Users/anushaasuri/.m2/repository/com/google/guava/failureaccess/1.0.1/failureaccess-1.0.1.jar:/Users/anushaasuri/.m2/repository/com/google/guava/listenablefuture/9999.0-empty-to-avoid-conflict-with-guava/listenablefuture-9999.0-empty-to-avoid-conflict-with-guava.jar:/Users/anushaasuri/.m2/repository/com/google/code/findbugs/jsr305/3.0.2/jsr305-3.0.2.jar:/Users/anushaasuri/.m2/repository/org/checkerframework/checker-qual/3.5.0/checker-qual-3.5.0.jar:/Users/anushaasuri/.m2/repository/com/google/errorprone/error_prone_annotations/2.3.4/error_prone_annotations-2.3.4.jar:/Users/anushaasuri/.m2/repository/com/google/j2objc/j2objc-annotations/1.3/j2objc-annotations-1.3.jar:/Users/anushaasuri/.m2/repository/commons-configuration/commons-configuration/1.10/commons-configuration-1.10.jar:/Users/anushaasuri/.m2/repository/commons-lang/commons-lang/2.6/commons-lang-2.6.jar:"/>
+    <property name="sun.cpu.endian" value="little"/>
+    <property name="user.home" value="/Users/anushaasuri"/>
+    <property name="user.language" value="en"/>
+    <property name="java.specification.vendor" value="Oracle Corporation"/>
+    <property name="java.version.date" value="2025-07-15"/>
+    <property name="java.home" value="/Library/Java/JavaVirtualMachines/jdk-21.jdk/Contents/Home"/>
+    <property name="file.separator" value="/"/>
+    <property name="basedir" value="/Users/anushaasuri/Downloads/osnet-api-tests"/>
+    <property name="java.vm.compressedOopsMode" value="Zero based"/>
+    <property name="line.separator" value="&#10;"/>
+    <property name="java.vm.specification.vendor" value="Oracle Corporation"/>
+    <property name="java.specification.name" value="Java Platform API Specification"/>
+    <property name="apple.awt.application.name" value="ForkedBooter"/>
+    <property name="surefire.real.class.path" value="/Users/anushaasuri/Downloads/osnet-api-tests/target/surefire/surefirebooter-20260520131326363_3.jar"/>
+    <property name="sun.management.compiler" value="HotSpot 64-Bit Tiered Compilers"/>
+    <property name="ftp.nonProxyHosts" value="local|*.local|169.254/16|*.169.254/16"/>
+    <property name="java.runtime.version" value="21.0.8+12-LTS-250"/>
+    <property name="user.name" value="anushaasuri"/>
+    <property name="stdout.encoding" value="UTF-8"/>
+    <property name="path.separator" value=":"/>
+    <property name="os.version" value="26.1"/>
+    <property name="java.runtime.name" value="Java(TM) SE Runtime Environment"/>
+    <property name="file.encoding" value="UTF-8"/>
+    <property name="java.vm.name" value="Java HotSpot(TM) 64-Bit Server VM"/>
+    <property name="localRepository" value="/Users/anushaasuri/.m2/repository"/>
+    <property name="java.vendor.url.bug" value="https://bugreport.java.com/bugreport/"/>
+    <property name="java.io.tmpdir" value="/var/folders/v6/3l31pqqs0l945g3cr53sk1dc0000gn/T/"/>
+    <property name="java.version" value="21.0.8"/>
+    <property name="user.dir" value="/Users/anushaasuri/Downloads/osnet-api-tests"/>
+    <property name="os.arch" value="aarch64"/>
+    <property name="java.vm.specification.name" value="Java Virtual Machine Specification"/>
+    <property name="native.encoding" value="UTF-8"/>
+    <property name="java.library.path" value="/Users/anushaasuri/Library/Java/Extensions:/Library/Java/Extensions:/Network/Library/Java/Extensions:/System/Library/Java/Extensions:/usr/lib/java:."/>
+    <property name="java.vm.info" value="mixed mode, sharing"/>
+    <property name="stderr.encoding" value="UTF-8"/>
+    <property name="java.vendor" value="Oracle Corporation"/>
+    <property name="java.vm.version" value="21.0.8+12-LTS-250"/>
+    <property name="sun.io.unicode.encoding" value="UnicodeBig"/>
+    <property name="socksNonProxyHosts" value="local|*.local|169.254/16|*.169.254/16"/>
+    <property name="java.class.version" value="65.0"/>
+  </properties>
+  <testcase name="OS Net Stations - Single Station Endpoint - GET /stations/{stationId} returns HTTP 200 for a known station" classname="OS Net Stations - Single Station Endpoint" time="0.884">
+    <system-out><![CDATA[
+Scenario: GET /stations/{stationId} returns HTTP 200 for a known station &amp#27;[90m# features/station_by_id.feature:12&amp#27;[0m
+
+[START] GET /stations/{stationId} returns HTTP 200 for a known station
+  &amp#27;[32mGiven &amp#27;[0m&amp#27;[32mthe OS Net API is available&amp#27;[0m                                      &amp#27;[90m# com.osnet.api.tests.stepdefs.CommonStepDefs.theOsNetApiIsAvailable()&amp#27;[0m
+  &amp#27;[32mGiven &amp#27;[0m&amp#27;[32ma known station ID &amp#27;[0m&amp#27;[32m&amp#27;[1m"ABEP"&amp#27;[0m                                        &amp#27;[90m# com.osnet.api.tests.stepdefs.CommonStepDefs.aKnownStationId(java.lang.String)&amp#27;[0m
+Request method:	GET
+Request URI:	https://api.os.uk/positioning/osnet/v1/stations/ABEP?key=5cOwPlj9Y1W1AWL4dPUcKWK7e3qWs2qK
+  &amp#27;[32mWhen &amp#27;[0m&amp#27;[32mI request details for that station&amp#27;[0m                                &amp#27;[90m# com.osnet.api.tests.stepdefs.StationByIdStepDefs.iRequestDetailsForThatStation()&amp#27;[0m
+  &amp#27;[32mThen &amp#27;[0m&amp#27;[32mthe response status code should be &amp#27;[0m&amp#27;[32m&amp#27;[1m200&amp#27;[0m                            &amp#27;[90m# com.osnet.api.tests.stepdefs.CommonStepDefs.theResponseStatusCodeShouldBe(int)&amp#27;[0m
+[END]   GET /stations/{stationId} returns HTTP 200 for a known station → PASSED
+
+]]></system-out>
+    <system-err><![CDATA[SLF4J: Failed to load class "org.slf4j.impl.StaticLoggerBinder".
+SLF4J: Defaulting to no-operation (NOP) logger implementation
+SLF4J: See http://www.slf4j.org/codes.html#StaticLoggerBinder for further details.
+]]></system-err>
+  </testcase>
+  <testcase name="OS Net Stations - Single Station Endpoint - GET /stations/{stationId} returns HTTP 404 for an unknown station" classname="OS Net Stations - Single Station Endpoint" time="0.267">
+    <system-out><![CDATA[
+Scenario: GET /stations/{stationId} returns HTTP 404 for an unknown station &amp#27;[90m# features/station_by_id.feature:17&amp#27;[0m
+
+[START] GET /stations/{stationId} returns HTTP 404 for an unknown station
+  &amp#27;[32mGiven &amp#27;[0m&amp#27;[32mthe OS Net API is available&amp#27;[0m                                         &amp#27;[90m# com.osnet.api.tests.stepdefs.CommonStepDefs.theOsNetApiIsAvailable()&amp#27;[0m
+  &amp#27;[32mGiven &amp#27;[0m&amp#27;[32man unknown station ID &amp#27;[0m&amp#27;[32m&amp#27;[1m"ZZZZ"&amp#27;[0m                                        &amp#27;[90m# com.osnet.api.tests.stepdefs.CommonStepDefs.anUnknownStationId(java.lang.String)&amp#27;[0m
+Request method:	GET
+Request URI:	https://api.os.uk/positioning/osnet/v1/stations/ZZZZ?key=5cOwPlj9Y1W1AWL4dPUcKWK7e3qWs2qK
+  &amp#27;[32mWhen &amp#27;[0m&amp#27;[32mI request details for that station&amp#27;[0m                                   &amp#27;[90m# com.osnet.api.tests.stepdefs.StationByIdStepDefs.iRequestDetailsForThatStation()&amp#27;[0m
+  &amp#27;[32mThen &amp#27;[0m&amp#27;[32mthe response status code should be &amp#27;[0m&amp#27;[32m&amp#27;[1m404&amp#27;[0m                               &amp#27;[90m# com.osnet.api.tests.stepdefs.CommonStepDefs.theResponseStatusCodeShouldBe(int)&amp#27;[0m
+[END]   GET /stations/{stationId} returns HTTP 404 for an unknown station → PASSED
+
+]]></system-out>
+  </testcase>
+  <testcase name="OS Net Stations - Single Station Endpoint - The returned station ID matches the requested ID" classname="OS Net Stations - Single Station Endpoint" time="0.45">
+    <system-out><![CDATA[
+Scenario: The returned station ID matches the requested ID &amp#27;[90m# features/station_by_id.feature:23&amp#27;[0m
+
+[START] The returned station ID matches the requested ID
+  &amp#27;[32mGiven &amp#27;[0m&amp#27;[32mthe OS Net API is available&amp#27;[0m                        &amp#27;[90m# com.osnet.api.tests.stepdefs.CommonStepDefs.theOsNetApiIsAvailable()&amp#27;[0m
+  &amp#27;[32mGiven &amp#27;[0m&amp#27;[32ma known station ID &amp#27;[0m&amp#27;[32m&amp#27;[1m"ABEP"&amp#27;[0m                          &amp#27;[90m# com.osnet.api.tests.stepdefs.CommonStepDefs.aKnownStationId(java.lang.String)&amp#27;[0m
+Request method:	GET
+Request URI:	https://api.os.uk/positioning/osnet/v1/stations/ABEP?key=5cOwPlj9Y1W1AWL4dPUcKWK7e3qWs2qK
+  &amp#27;[32mWhen &amp#27;[0m&amp#27;[32mI request details for that station&amp#27;[0m                  &amp#27;[90m# com.osnet.api.tests.stepdefs.StationByIdStepDefs.iRequestDetailsForThatStation()&amp#27;[0m
+  &amp#27;[32mThen &amp#27;[0m&amp#27;[32mthe response stationId should equal &amp#27;[0m&amp#27;[32m&amp#27;[1m"ABEP"&amp#27;[0m          &amp#27;[90m# com.osnet.api.tests.stepdefs.StationByIdStepDefs.theResponseStationIdShouldEqual(java.lang.String)&amp#27;[0m
+[END]   The returned station ID matches the requested ID → PASSED
+
+]]></system-out>
+  </testcase>
+  <testcase name="OS Net Stations - Single Station Endpoint - The returned station has a non-blank stationName" classname="OS Net Stations - Single Station Endpoint" time="0.241">
+    <system-out><![CDATA[
+Scenario: The returned station has a non-blank stationName   &amp#27;[90m# features/station_by_id.feature:28&amp#27;[0m
+
+[START] The returned station has a non-blank stationName
+  &amp#27;[32mGiven &amp#27;[0m&amp#27;[32mthe OS Net API is available&amp#27;[0m                          &amp#27;[90m# com.osnet.api.tests.stepdefs.CommonStepDefs.theOsNetApiIsAvailable()&amp#27;[0m
+  &amp#27;[32mGiven &amp#27;[0m&amp#27;[32ma known station ID &amp#27;[0m&amp#27;[32m&amp#27;[1m"ABEP"&amp#27;[0m                            &amp#27;[90m# com.osnet.api.tests.stepdefs.CommonStepDefs.aKnownStationId(java.lang.String)&amp#27;[0m
+Request method:	GET
+Request URI:	https://api.os.uk/positioning/osnet/v1/stations/ABEP?key=5cOwPlj9Y1W1AWL4dPUcKWK7e3qWs2qK
+  &amp#27;[32mWhen &amp#27;[0m&amp#27;[32mI request details for that station&amp#27;[0m                    &amp#27;[90m# com.osnet.api.tests.stepdefs.StationByIdStepDefs.iRequestDetailsForThatStation()&amp#27;[0m
+  &amp#27;[32mThen &amp#27;[0m&amp#27;[32mthe response should contain a non-blank &amp#27;[0m&amp#27;[32m&amp#27;[1m"stationName"&amp#27;[0m &amp#27;[90m# com.osnet.api.tests.stepdefs.StationByIdStepDefs.theResponseShouldContainANonBlankField(java.lang.String)&amp#27;[0m
+[END]   The returned station has a non-blank stationName → PASSED
+
+]]></system-out>
+  </testcase>
+  <testcase name="OS Net Stations - Single Station Endpoint - Single station response contains all required coordinate fields" classname="OS Net Stations - Single Station Endpoint" time="0.248">
+    <system-out><![CDATA[
+Scenario: Single station response contains all required coordinate fields &amp#27;[90m# features/station_by_id.feature:33&amp#27;[0m
+
+[START] Single station response contains all required coordinate fields
+  &amp#27;[32mGiven &amp#27;[0m&amp#27;[32mthe OS Net API is available&amp#27;[0m                                       &amp#27;[90m# com.osnet.api.tests.stepdefs.CommonStepDefs.theOsNetApiIsAvailable()&amp#27;[0m
+  &amp#27;[32mGiven &amp#27;[0m&amp#27;[32ma known station ID &amp#27;[0m&amp#27;[32m&amp#27;[1m"ABEP"&amp#27;[0m                                         &amp#27;[90m# com.osnet.api.tests.stepdefs.CommonStepDefs.aKnownStationId(java.lang.String)&amp#27;[0m
+Request method:	GET
+Request URI:	https://api.os.uk/positioning/osnet/v1/stations/ABEP?key=5cOwPlj9Y1W1AWL4dPUcKWK7e3qWs2qK
+  &amp#27;[32mWhen &amp#27;[0m&amp#27;[32mI request details for that station&amp#27;[0m                                 &amp#27;[90m# com.osnet.api.tests.stepdefs.StationByIdStepDefs.iRequestDetailsForThatStation()&amp#27;[0m
+  &amp#27;[32mThen &amp#27;[0m&amp#27;[32mthe station response should contain the coordinate fields:&amp#27;[0m         &amp#27;[90m# com.osnet.api.tests.stepdefs.StationByIdStepDefs.theStationResponseShouldContainCoordinateFields(io.cucumber.datatable.DataTable)&amp#27;[0m
+    | field    |
+    | ETRS89_X |
+    | ETRS89_Y |
+    | ETRS89_Z |
+    | ETRS89_H |
+    | OSGB36_E |
+    | OSGB36_N |
+    | ortho_h  |
+[END]   Single station response contains all required coordinate fields → PASSED
+
+]]></system-out>
+  </testcase>
+  <testcase name="OS Net Stations - Station Log Endpoint - GET /stations/{stationId}/log returns HTTP 200 for a known station" classname="OS Net Stations - Station Log Endpoint" time="0.358">
+    <system-out><![CDATA[
+Scenario: GET /stations/{stationId}/log returns HTTP 200 for a known station &amp#27;[90m# features/station_log.feature:11&amp#27;[0m
+
+[START] GET /stations/{stationId}/log returns HTTP 200 for a known station
+  &amp#27;[32mGiven &amp#27;[0m&amp#27;[32mthe OS Net API is available&amp#27;[0m                                          &amp#27;[90m# com.osnet.api.tests.stepdefs.CommonStepDefs.theOsNetApiIsAvailable()&amp#27;[0m
+  &amp#27;[32mGiven &amp#27;[0m&amp#27;[32ma known station ID &amp#27;[0m&amp#27;[32m&amp#27;[1m"ABEP"&amp#27;[0m                                            &amp#27;[90m# com.osnet.api.tests.stepdefs.CommonStepDefs.aKnownStationId(java.lang.String)&amp#27;[0m
+Request method:	GET
+Request URI:	https://api.os.uk/positioning/osnet/v1/stations/ABEP/log?key=5cOwPlj9Y1W1AWL4dPUcKWK7e3qWs2qK
+  &amp#27;[32mWhen &amp#27;[0m&amp#27;[32mI request the log for that station&amp#27;[0m                                    &amp#27;[90m# com.osnet.api.tests.stepdefs.StationLogStepDefs.iRequestTheLogForThatStation()&amp#27;[0m
+  &amp#27;[32mThen &amp#27;[0m&amp#27;[32mthe response status code should be &amp#27;[0m&amp#27;[32m&amp#27;[1m200&amp#27;[0m                                &amp#27;[90m# com.osnet.api.tests.stepdefs.CommonStepDefs.theResponseStatusCodeShouldBe(int)&amp#27;[0m
+[END]   GET /stations/{stationId}/log returns HTTP 200 for a known station → PASSED
+
+]]></system-out>
+  </testcase>
+  <testcase name="OS Net Stations - Station Log Endpoint - GET /stations/{stationId}/log returns HTTP 404 for an unknown station" classname="OS Net Stations - Station Log Endpoint" time="0.23">
+    <system-out><![CDATA[
+Scenario: GET /stations/{stationId}/log returns HTTP 404 for an unknown station &amp#27;[90m# features/station_log.feature:16&amp#27;[0m
+
+[START] GET /stations/{stationId}/log returns HTTP 404 for an unknown station
+  &amp#27;[32mGiven &amp#27;[0m&amp#27;[32mthe OS Net API is available&amp#27;[0m                                             &amp#27;[90m# com.osnet.api.tests.stepdefs.CommonStepDefs.theOsNetApiIsAvailable()&amp#27;[0m
+  &amp#27;[32mGiven &amp#27;[0m&amp#27;[32man unknown station ID &amp#27;[0m&amp#27;[32m&amp#27;[1m"ZZZZ"&amp#27;[0m                                            &amp#27;[90m# com.osnet.api.tests.stepdefs.CommonStepDefs.anUnknownStationId(java.lang.String)&amp#27;[0m
+Request method:	GET
+Request URI:	https://api.os.uk/positioning/osnet/v1/stations/ZZZZ/log?key=5cOwPlj9Y1W1AWL4dPUcKWK7e3qWs2qK
+  &amp#27;[32mWhen &amp#27;[0m&amp#27;[32mI request the log for that station&amp#27;[0m                                       &amp#27;[90m# com.osnet.api.tests.stepdefs.StationLogStepDefs.iRequestTheLogForThatStation()&amp#27;[0m
+  &amp#27;[32mThen &amp#27;[0m&amp#27;[32mthe response status code should be &amp#27;[0m&amp#27;[32m&amp#27;[1m404&amp#27;[0m                                   &amp#27;[90m# com.osnet.api.tests.stepdefs.CommonStepDefs.theResponseStatusCodeShouldBe(int)&amp#27;[0m
+[END]   GET /stations/{stationId}/log returns HTTP 404 for an unknown station → PASSED
+
+]]></system-out>
+  </testcase>
+  <testcase name="OS Net Stations - Station Log Endpoint - The log response body is not empty" classname="OS Net Stations - Station Log Endpoint" time="0.271">
+    <system-out><![CDATA[
+Scenario: The log response body is not empty &amp#27;[90m# features/station_log.feature:22&amp#27;[0m
+
+[START] The log response body is not empty
+  &amp#27;[32mGiven &amp#27;[0m&amp#27;[32mthe OS Net API is available&amp#27;[0m          &amp#27;[90m# com.osnet.api.tests.stepdefs.CommonStepDefs.theOsNetApiIsAvailable()&amp#27;[0m
+  &amp#27;[32mGiven &amp#27;[0m&amp#27;[32ma known station ID &amp#27;[0m&amp#27;[32m&amp#27;[1m"ABEP"&amp#27;[0m            &amp#27;[90m# com.osnet.api.tests.stepdefs.CommonStepDefs.aKnownStationId(java.lang.String)&amp#27;[0m
+Request method:	GET
+Request URI:	https://api.os.uk/positioning/osnet/v1/stations/ABEP/log?key=5cOwPlj9Y1W1AWL4dPUcKWK7e3qWs2qK
+  &amp#27;[32mWhen &amp#27;[0m&amp#27;[32mI request the log for that station&amp#27;[0m    &amp#27;[90m# com.osnet.api.tests.stepdefs.StationLogStepDefs.iRequestTheLogForThatStation()&amp#27;[0m
+  &amp#27;[32mThen &amp#27;[0m&amp#27;[32mthe response body should not be empty&amp#27;[0m &amp#27;[90m# com.osnet.api.tests.stepdefs.CommonStepDefs.theResponseBodyShouldNotBeEmpty()&amp#27;[0m
+[END]   The log response body is not empty → PASSED
+
+]]></system-out>
+  </testcase>
+  <testcase name="OS Net Stations - Station Log Endpoint - The log response Content-Type is text/plain or application/xml" classname="OS Net Stations - Station Log Endpoint" time="0.207">
+    <system-out><![CDATA[
+Scenario: The log response Content-Type is text/plain or application/xml                                    &amp#27;[90m# features/station_log.feature:27&amp#27;[0m
+
+[START] The log response Content-Type is text/plain or application/xml
+  &amp#27;[32mGiven &amp#27;[0m&amp#27;[32mthe OS Net API is available&amp#27;[0m                                                                         &amp#27;[90m# com.osnet.api.tests.stepdefs.CommonStepDefs.theOsNetApiIsAvailable()&amp#27;[0m
+  &amp#27;[32mGiven &amp#27;[0m&amp#27;[32ma known station ID &amp#27;[0m&amp#27;[32m&amp#27;[1m"ABEP"&amp#27;[0m                                                                           &amp#27;[90m# com.osnet.api.tests.stepdefs.CommonStepDefs.aKnownStationId(java.lang.String)&amp#27;[0m
+Request method:	GET
+Request URI:	https://api.os.uk/positioning/osnet/v1/stations/ABEP/log?key=5cOwPlj9Y1W1AWL4dPUcKWK7e3qWs2qK
+  &amp#27;[32mWhen &amp#27;[0m&amp#27;[32mI request the log for that station&amp#27;[0m                                                                   &amp#27;[90m# com.osnet.api.tests.stepdefs.StationLogStepDefs.iRequestTheLogForThatStation()&amp#27;[0m
+  &amp#27;[32mThen &amp#27;[0m&amp#27;[32mthe Content-Type header should be one of &amp#27;[0m&amp#27;[32m&amp#27;[1m"text/plain"&amp#27;[0m&amp#27;[32m, &amp#27;[0m&amp#27;[32m&amp#27;[1m"application/xml"&amp#27;[0m&amp#27;[32m, &amp#27;[0m&amp#27;[32m&amp#27;[1m"application/problem+json"&amp#27;[0m &amp#27;[90m# com.osnet.api.tests.stepdefs.CommonStepDefs.theContentTypeHeaderShouldBeOneOfThree(java.lang.String,java.lang.String,java.lang.String)&amp#27;[0m
+  &amp#27;[32mThen &amp#27;[0m&amp#27;[32mthe response status code should be &amp#27;[0m&amp#27;[32m&amp#27;[1m200&amp#27;[0m&amp#27;[32m or &amp#27;[0m&amp#27;[32m&amp#27;[1m404&amp#27;[0m                                                        &amp#27;[90m# com.osnet.api.tests.stepdefs.CommonStepDefs.theResponseStatusCodeShouldBeOneOf(int,int)&amp#27;[0m
+[END]   The log response Content-Type is text/plain or application/xml → PASSED
+
+]]></system-out>
+  </testcase>
+  <testcase name="OS Net Stations - List Endpoint - GET /stations returns HTTP 200" classname="OS Net Stations - List Endpoint" time="0.61">
+    <system-out><![CDATA[
+@smoke
+Scenario: GET /stations returns HTTP 200                             &amp#27;[90m# features/stations_list.feature:12&amp#27;[0m
+
+[START] GET /stations returns HTTP 200
+  &amp#27;[32mGiven &amp#27;[0m&amp#27;[32mthe OS Net API is available&amp#27;[0m                                  &amp#27;[90m# com.osnet.api.tests.stepdefs.CommonStepDefs.theOsNetApiIsAvailable()&amp#27;[0m
+Request method:	GET
+Request URI:	https://api.os.uk/positioning/osnet/v1/stations?key=5cOwPlj9Y1W1AWL4dPUcKWK7e3qWs2qK
+  &amp#27;[32mWhen &amp#27;[0m&amp#27;[32mI request the list of all stations&amp#27;[0m                            &amp#27;[90m# com.osnet.api.tests.stepdefs.StationsListStepDefs.iRequestTheListOfAllStations()&amp#27;[0m
+  &amp#27;[32mThen &amp#27;[0m&amp#27;[32mthe response status code should be &amp#27;[0m&amp#27;[32m&amp#27;[1m200&amp#27;[0m                        &amp#27;[90m# com.osnet.api.tests.stepdefs.CommonStepDefs.theResponseStatusCodeShouldBe(int)&amp#27;[0m
+  &amp#27;[32mThen &amp#27;[0m&amp#27;[32mthe response body should be a non-empty JSON array&amp#27;[0m            &amp#27;[90m# com.osnet.api.tests.stepdefs.StationsListStepDefs.theResponseBodyShouldBeANonEmptyJsonArray()&amp#27;[0m
+  &amp#27;[32mThen &amp#27;[0m&amp#27;[32mevery station in the list should have a non-blank &amp#27;[0m&amp#27;[32m&amp#27;[1m"stationId"&amp#27;[0m &amp#27;[90m# com.osnet.api.tests.stepdefs.StationsListStepDefs.everyStationInTheListShouldHaveANonBlankField(java.lang.String)&amp#27;[0m
+[END]   GET /stations returns HTTP 200 → PASSED
+
+]]></system-out>
+  </testcase>
+  <testcase name="OS Net Stations - List Endpoint - Each station contains required coordinate fields" classname="OS Net Stations - List Endpoint" time="0.403">
+    <system-out><![CDATA[
+@regression
+Scenario: Each station contains required coordinate fields           &amp#27;[90m# features/stations_list.feature:28&amp#27;[0m
+
+[START] Each station contains required coordinate fields
+  &amp#27;[32mGiven &amp#27;[0m&amp#27;[32mthe OS Net API is available&amp#27;[0m                                  &amp#27;[90m# com.osnet.api.tests.stepdefs.CommonStepDefs.theOsNetApiIsAvailable()&amp#27;[0m
+Request method:	GET
+Request URI:	https://api.os.uk/positioning/osnet/v1/stations?key=5cOwPlj9Y1W1AWL4dPUcKWK7e3qWs2qK
+  &amp#27;[32mWhen &amp#27;[0m&amp#27;[32mI request the list of all stations&amp#27;[0m                            &amp#27;[90m# com.osnet.api.tests.stepdefs.StationsListStepDefs.iRequestTheListOfAllStations()&amp#27;[0m
+  &amp#27;[32mThen &amp#27;[0m&amp#27;[32mevery station should contain the mandatory coordinate fields:&amp#27;[0m &amp#27;[90m# com.osnet.api.tests.stepdefs.StationsListStepDefs.everyStationShouldContainCoordinateFields(io.cucumber.datatable.DataTable)&amp#27;[0m
+    | field    |
+    | ETRS89_X |
+    | ETRS89_Y |
+    | ETRS89_Z |
+    | ETRS89_H |
+    | OSGB36_E |
+    | OSGB36_N |
+[END]   Each station contains required coordinate fields → PASSED
+
+]]></system-out>
+  </testcase>
+</testsuite>
